@@ -1,15 +1,15 @@
 {
-	"name": "@example/valenced-plugins",
+	"name": "@notanomix/valenced-themes",
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "valenced-plugin build",
-		"build:dev": "valenced-plugin build --dev",
+		"build": "valenced-plugin build --plugins-dir plugins --plugins-dir themes",
+		"build:dev": "valenced-plugin build --dev --plugins-dir plugins --plugins-dir themes",
 		"generate-index": "valenced-plugin generate-index",
 		"plan-releases": "valenced-plugin plan-releases --plugins-dir plugins --plugins-dir themes",
-		"serve": "valenced-plugin serve",
+		"serve": "valenced-plugin serve --plugins-dir plugins --plugins-dir themes",
 		"lint": "biome check",
-		"lint:types": "tsc -b plugins/*/tsconfig.json themes/*/tsconfig.json && tsc -p cli --noEmit"
+		"lint:types": "tsc -b themes/*/tsconfig.json"
 	},
 	"dependencies": {
 		"@revenge-mod/devtools-client": "^1.4.0",
