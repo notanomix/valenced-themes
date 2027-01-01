@@ -190,12 +190,12 @@ function buildColors() {
 
 export default plugin({
 	preInit({ themes }) {
-		themes.registerGroup('aoi-anime', {
+		themes.registerGroup('aoi-anime-girl', {
 			name: 'Aoi Anime Girl',
 			description: 'Chill midnight coastal anime girl theme.',
 		})
 
-		themes.registerTheme('aoi-anime', 'aoi-anime', {
+		themes.registerTheme('aoi-anime-girl', 'aoi-anime-girl', {
 			name: 'Aoi Anime Girl',
 			description:
 				'Deep midnight navy surfaces and soft moonlight blue accents over a twilight ocean anime girl background.',
