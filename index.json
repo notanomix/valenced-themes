@@ -2,6 +2,7 @@
   "format": 1,
   "name": "Anomix's Themes",
   "description": "Valenced themes by Not Anomix",
+  "icon": "PaintPaletteIcon",
   "plugins": {
     "notanomix.aoi-anime-girl": {
       "name": "Aoi Anime Girl",
