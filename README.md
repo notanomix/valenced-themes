@@ -2,14 +2,14 @@
 
 ## Install
 
-1. Open **Settings > Valenced > Themes**, tap **Manage theme plugins**, then tap **+** and the gear icon.
-2. Paste this under **Repository URL** and tap **Add repository**:
+1. Open **Settings > Valenced > Plugins**, tap the **gear icon**, paste this repository URL, and tap **Add**:
 
 ```
-https://notanomix.github.io/valenced-themes/index.json
+[https://notanomix.github.io/valenced-themes/index.json](https://notanomix.github.io/valenced-themes/index.json)
 ```
 
-3. Install a theme and pick it under **Settings > Valenced > Themes > Colors**.
+2. Go to **Settings > Valenced > Themes > Manage theme plugins**, tap **+**, install a theme, and enable it.
+3. Go to **Settings > Valenced > Themes > Colors** and tap the theme to apply both its colors and background.
 
 ## Themes
 
