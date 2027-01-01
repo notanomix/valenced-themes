@@ -15,4 +15,4 @@ https://notanomix.github.io/valenced-themes/index.json
 
 | Name | Description | Source |
 | --- | --- | --- |
-| Aoi Anime | Chill midnight coastal anime girl theme with deep navy surfaces, moonlight blue accents, and a twilight ocean background. | [Source](themes/aoi-anime/js) |
+| Aoi Anime Girl | Chill midnight coastal anime girl theme with deep navy surfaces, moonlight blue accents, and a twilight ocean background. | [Source](themes/aoi-anime/js) |

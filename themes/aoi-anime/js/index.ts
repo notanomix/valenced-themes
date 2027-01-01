@@ -1,6 +1,6 @@
 /// <reference types="@valenced/themes-api" />
 
-// Aoi Anime — Chill midnight coastal anime girl theme for Valenced.
+// Aoi Anime Girl — Chill midnight coastal anime girl theme for Valenced.
 // Created by Not Anomix (https://github.com/notanomix). Licensed under GNU GPL-3.0.
 
 const MIDNIGHT_COAST: Record<string, string> = {
@@ -191,12 +191,12 @@ function buildColors() {
 export default plugin({
 	preInit({ themes }) {
 		themes.registerGroup('aoi-anime', {
-			name: 'Aoi Anime',
+			name: 'Aoi Anime Girl',
 			description: 'Chill midnight coastal anime girl theme.',
 		})
 
 		themes.registerTheme('aoi-anime', 'aoi-anime', {
-			name: 'Aoi Anime',
+			name: 'Aoi Anime Girl',
 			description:
 				'Deep midnight navy surfaces and soft moonlight blue accents over a twilight ocean anime girl background.',
 			background: {
