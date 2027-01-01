@@ -3,35 +3,19 @@
   "name": "Anomix's Themes",
   "description": "Valenced themes by Not Anomix",
   "plugins": {
-    "notanomix.aoi-anime": {
+    "notanomix.aoi-anime-girl": {
       "name": "Aoi Anime Girl",
       "description": "Chill midnight coastal anime girl theme with deep navy surfaces, moonlight blue accents, and a twilight ocean background.",
       "author": "Not Anomix <1385124172757467166> (https://github.com/notanomix \"GitHub\")",
       "icon": "PaintPaletteIcon",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.0"
       },
       "versions": {
         "1.0.0": {
-          "url": "https://notanomix.github.io/valenced-themes/pool/notanomix.aoi-anime@1.0.0.zip",
-          "sha256": "4a57f7db0c56369d21703f3aa3ce49735bb78b78fb0bcbced784758940260029",
-          "size": 99145,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": ">=352.2"
-            },
-            "valenced.api.themes": {
-              "version": ">=1 <2"
-            }
-          }
-        },
-        "1.0.1": {
-          "url": "https://notanomix.github.io/valenced-themes/pool/notanomix.aoi-anime@1.0.1.zip",
-          "sha256": "ddca359957bfe72b4e207b1b65bfd55f395bb57f16a72fc520146d0f7e5f8ec6",
-          "size": 99154,
+          "url": "https://notanomix.github.io/valenced-themes/pool/notanomix.aoi-anime-girl@1.0.0.zip",
+          "sha256": "b17dfbffeae4215f5a54f525579cb600a714da1c62730858ce345acbea658382",
+          "size": 99159,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
