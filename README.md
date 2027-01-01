@@ -5,7 +5,7 @@
 1. Open **Settings > Valenced > Plugins**, tap the **gear icon**, paste this repository URL, and tap **Add**:
 
 ```
-[https://notanomix.github.io/valenced-themes/index.json](https://notanomix.github.io/valenced-themes/index.json)
+https://notanomix.github.io/valenced-themes/index.json
 ```
 
 2. Go to **Settings > Valenced > Themes > Manage theme plugins**, tap **+**, install a theme, and enable it.
